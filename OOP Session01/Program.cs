@@ -23,6 +23,23 @@
             #endregion
 
             #endregion
+
+            #region part 2
+
+            #region Q1
+            DeliveryAddress address = new DeliveryAddress("cairo", "nozha", 123);
+            DeliveryAddress address2 = new DeliveryAddress();
+            address2 = address;
+            address2.City = "alex";
+            address2.Street = "stanli";
+            address2.BuildingNumber = 456;
+
+            Console.WriteLine(address.GetFullAddress());
+            Console.WriteLine(address2.GetFullAddress()); 
+            #endregion
+
+
+            #endregion
         }
     }
 }
